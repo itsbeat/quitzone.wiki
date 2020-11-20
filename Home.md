@@ -2,4 +2,4 @@
 
 ## Documentazione Tecnica
 
-1. [Autenticazione](../Autenticazione)
+1. [Autenticazione](./Autenticazione)
